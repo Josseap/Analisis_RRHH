@@ -34,7 +34,9 @@ This project presents an **interactive dashboard in Power BI** for analyzing emp
 
 ##  Dashboard Preview
 ![Dashboard Preview](img/dashboard_colab.PNG)
+---
 ![Dashboard Preview](img/dashboard_desempeño.PNG)
+---
 ![Dashboard Preview](img/dashboard_sueldos.PNG)
 
 ---
